@@ -1,4 +1,4 @@
-# 📋 signaal-template
+# 📋 signaal-gemma3
 
 A Gemma3 app plugin for [signaalbot](https://github.com/startung/signaalbot) - chat with a locally hosted instance of Gemma3.
 
